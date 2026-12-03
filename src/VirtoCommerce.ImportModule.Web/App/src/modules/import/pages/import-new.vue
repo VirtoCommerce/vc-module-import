@@ -219,7 +219,7 @@
                     :title="$t('IMPORT.PAGES.RESUME.TOOLTIP')"
                     outline
                     size="sm"
-                    @click.stop="onResumeClick(data)"
+                    @click="onResumeClick(data)"
                   >
                     {{ $t("IMPORT.PAGES.RESUME.BUTTON") }}
                   </VcButton>
