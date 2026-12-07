@@ -161,14 +161,12 @@ const bladeToolbar = ref<IBladeToolbar[]>([
       if (canSave.value) {
         if (param.value) {
           await updateImportProfile(profileDetails.value);
-          setBaseline();
           callParent("reloadParent");
         } else {
           await createImportProfile(profileDetails.value);
-          setBaseline();
           callParent("reload");
         }
-        closeSelf();
+        closeSelf({ force: true });
       }
     },
     disabled: computed(() => !canSave.value),
