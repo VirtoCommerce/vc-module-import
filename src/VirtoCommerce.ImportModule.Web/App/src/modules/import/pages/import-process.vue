@@ -152,7 +152,7 @@ onMounted(async () => {
 
 <style lang="scss">
 :root {
-  --color-error: var(--base-error-color);
+  --color-error: var(--danger-500);
   --import-process-description-color: var(--neutrals-800);
   --import-process-border-color: var(--secondary-200);
   --import-process-preview-text-color: var(--primary-500);

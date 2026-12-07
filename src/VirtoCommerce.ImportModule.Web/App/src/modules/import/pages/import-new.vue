@@ -219,7 +219,7 @@
                     :title="$t('IMPORT.PAGES.RESUME.TOOLTIP')"
                     outline
                     size="sm"
-                    @click.stop="onResumeClick(data)"
+                    @click="onResumeClick(data)"
                   >
                     {{ $t("IMPORT.PAGES.RESUME.BUTTON") }}
                   </VcButton>
@@ -669,7 +669,7 @@ exposeToChildren({
 
 <style lang="scss">
 :root {
-  --color-error: var(--base-error-color);
+  --color-error: var(--danger-500);
   --import-new-description-color: var(--neutrals-800);
   --import-new-border-color: var(--secondary-200);
   --import-new-preview-text-color: var(--primary-500);

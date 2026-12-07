@@ -12,7 +12,7 @@
   <ItemGroup>
     <PackageReference Include="MathNet.Numerics" Version="5.0.0" />
     <PackageReference Include="VirtoCommerce.BackgroundJobs.Hangfire" Version="3.1055.0" />
-    <PackageReference Include="VirtoCommerce.Platform.Data" Version="3.1101.0" />
+    <PackageReference Include="VirtoCommerce.Platform.Data" Version="3.1107.0" />
   </ItemGroup>
 
   <ItemGroup>
